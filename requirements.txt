@@ -1,0 +1,7 @@
+pandas
+scikit-learn
+numpy
+
+You can Add 1000+ Conversation in data.csv for improvement.
+
+1st save the csv file, thne run the train.py file. After trainging is over You can Run the chatbot.py file.
